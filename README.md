@@ -1,4 +1,4 @@
-# Hi, I'm Dion Set 👋
+# Hi, I'm Dion Set 🧬
 
 **Founder, Synodic Labs AI**
 
